@@ -5,7 +5,7 @@ from datetime import datetime
 from telebot import types
 
 TOKEN = "8660627977:AAFvpE8jxVTfAbPeqfaVspz0L6p00yWRQ0g"
-bot = telebot.TeleBot(TOKEN)
+bot = telebot.TeleBot(8660627977:AAFvpE8jxVTfAbPeqfaVspz0L6p00yWRQ0g)
 
 DATA_FILE = "datos.json"
 
